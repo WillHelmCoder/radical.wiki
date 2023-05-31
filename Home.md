@@ -5,7 +5,7 @@ Tools we are working on:
 
 **RADs!**
 
-[[https://radicalcompanies.com/2022/05/22/rads!]]([https://radicalcompanies.com/2022/05/22/rads!])
+[https://radicalcompanies.com/2022/05/22/rads!](https://radicalcompanies.com/2022/05/22/rads!)
 
 **rMake!**
 
