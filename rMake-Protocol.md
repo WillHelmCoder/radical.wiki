@@ -28,15 +28,12 @@ Is the higher class that groups all my projects
 
 _We can add more properties to improve the experience._
 
-###Methods:
-Create()
-Rename()
-Delete()
-Archive()
-Sign()
+### Methods:
+Create()Rename()Delete()Archive()Sign()
 
 
 ##Project
 This class represents a context that group the main ideas we want to develop.
 
-Minimal information:
+### Properties (Minimal
+
