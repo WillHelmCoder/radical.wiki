@@ -3,7 +3,7 @@
 Our goal is to create tools that help people to organize and create communities freely.
 Tools we are working on:
 
-**rId!**
+[rID](https://github.com/WillHelmCoder/radical/wiki/rID!)
 
 
 **RADs!**
